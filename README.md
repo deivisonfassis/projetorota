@@ -39,7 +39,7 @@ encontrado na aplicação [FIGMA](docs/requisitos.md)
 - Backend(Python): Pedro Henrique
 
 
-
+aulapi11-12-26
 
 
 
