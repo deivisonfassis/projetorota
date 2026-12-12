@@ -25,7 +25,7 @@ encontrado em [docs/requisitos.md](docs/requisitos.md)
 encontrado em [docs/diagramas.md](docs/requisitos.md)
 
 ### Modelagem de dados
-encontrado em [docs/modelagem_de_dados.md](docs/modelagem_de_dados.md)
+encontrado em [docs/dados_rota.sql](docs/dados_rota.sql)
 
 ### Interfaces
 encontrado na aplicação [FIGMA](docs/requisitos.md)
