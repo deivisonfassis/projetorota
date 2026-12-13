@@ -22,7 +22,7 @@ O objetivo da aplicação e resolver o problema de passageiros que perdem o ôni
 encontrado em [docs/requisitos.md](docs/requisitos.md)
 
 ### Diagramas
-encontrado em [docs/diagramas.md](docs/requisitos.md)
+encontrado em [docs/diagramas.md](docs/diagramas.md)
 
 ### Modelagem de dados
 encontrado em [docs/dados_rota.sql](docs/dados_rota.sql)
